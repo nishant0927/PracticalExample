@@ -5,17 +5,23 @@ VisualStudioVersion = 17.11.35303.130
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Interface_Example", "Interface_Example\Interface_Example.csproj", "{6ADEE9A2-4CFA-491D-8D54-980A6452DF77}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AbstractClassExample", "AbstractClassExample\AbstractClassExample.csproj", "{681F27E2-F11F-4902-81B2-978399B31B8F}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AbstractClassExample", "AbstractClassExample\AbstractClassExample.csproj", "{681F27E2-F11F-4902-81B2-978399B31B8F}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Polymorphism", "Polymorphism\Polymorphism.csproj", "{3BFBCE47-E13B-420B-9A3E-7D2DCCF3F2BF}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Polymorphism", "Polymorphism\Polymorphism.csproj", "{3BFBCE47-E13B-420B-9A3E-7D2DCCF3F2BF}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Encapsulation_Example", "Encapsulation_Example\Encapsulation_Example.csproj", "{A30F1974-9E03-44B1-AB80-E009BC791DD5}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Encapsulation_Example", "Encapsulation_Example\Encapsulation_Example.csproj", "{A30F1974-9E03-44B1-AB80-E009BC791DD5}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Const_Readonly_Example", "Const_Readonly_Example\Const_Readonly_Example.csproj", "{9FCB2DE1-B009-4441-AA42-9176038852E5}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Const_Readonly_Example", "Const_Readonly_Example\Const_Readonly_Example.csproj", "{9FCB2DE1-B009-4441-AA42-9176038852E5}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ref_Out_In_Example", "Ref_Out_In_Example\Ref_Out_In_Example.csproj", "{D301280F-FE58-4A6A-BEF3-E622CDD617FB}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Ref_Out_In_Example", "Ref_Out_In_Example\Ref_Out_In_Example.csproj", "{D301280F-FE58-4A6A-BEF3-E622CDD617FB}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ValueType_ReferenceType_Example", "ValueType_ReferenceType_Example\ValueType_ReferenceType_Example.csproj", "{1C4B06B3-520D-445A-BACB-899029F17E3E}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ValueType_ReferenceType_Example", "ValueType_ReferenceType_Example\ValueType_ReferenceType_Example.csproj", "{1C4B06B3-520D-445A-BACB-899029F17E3E}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Delegates_Example", "Delegates_Example\Delegates_Example.csproj", "{9C982706-7C4B-4C7B-82DC-3C528CF4E816}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Constructor_Example", "Constructor_Example\Constructor_Example.csproj", "{6B0A75BA-AFE3-4F4C-AD20-E796B19075DF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Collection_Example", "Collection_Example\Collection_Example.csproj", "{EA42C333-8D31-43C6-A12B-5C10371E2713}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -51,6 +57,18 @@ Global
 		{1C4B06B3-520D-445A-BACB-899029F17E3E}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{1C4B06B3-520D-445A-BACB-899029F17E3E}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{1C4B06B3-520D-445A-BACB-899029F17E3E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9C982706-7C4B-4C7B-82DC-3C528CF4E816}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9C982706-7C4B-4C7B-82DC-3C528CF4E816}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9C982706-7C4B-4C7B-82DC-3C528CF4E816}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9C982706-7C4B-4C7B-82DC-3C528CF4E816}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6B0A75BA-AFE3-4F4C-AD20-E796B19075DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6B0A75BA-AFE3-4F4C-AD20-E796B19075DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6B0A75BA-AFE3-4F4C-AD20-E796B19075DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6B0A75BA-AFE3-4F4C-AD20-E796B19075DF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EA42C333-8D31-43C6-A12B-5C10371E2713}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EA42C333-8D31-43C6-A12B-5C10371E2713}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EA42C333-8D31-43C6-A12B-5C10371E2713}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EA42C333-8D31-43C6-A12B-5C10371E2713}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
